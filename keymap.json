@@ -1,0 +1,17 @@
+[
+  {
+    "context": "Editor && mode == full",
+    "bindings": {
+      "ctrl-alt-l": ["task::Spawn", { "task_name": "autolog: insert console log" }],
+      "ctrl-alt-i": ["task::Spawn", { "task_name": "autolog: insert console info" }],
+      "ctrl-alt-d": ["task::Spawn", { "task_name": "autolog: insert console debug" }],
+      "ctrl-alt-w": ["task::Spawn", { "task_name": "autolog: insert console warn" }],
+      "ctrl-alt-e": ["task::Spawn", { "task_name": "autolog: insert console error" }],
+      "ctrl-alt-t": ["task::Spawn", { "task_name": "autolog: insert console table" }],
+      "alt-shift-c": ["task::Spawn", { "task_name": "autolog: comment all logs" }],
+      "alt-shift-u": ["task::Spawn", { "task_name": "autolog: uncomment all logs" }],
+      "alt-shift-d": ["task::Spawn", { "task_name": "autolog: delete all logs" }],
+      "ctrl-alt-.": ["task::Spawn", { "task_name": "autolog: open config" }]
+    }
+  }
+]

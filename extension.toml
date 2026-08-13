@@ -1,0 +1,6 @@
+id = "autolog"
+name = "AutoLog"
+version = "0.1.0"
+schema_version = 1
+authors = ["Aftin"]
+description = "AutoLog: ctrl+alt+l inserts a console.log statement with function name, file:line, and value (task-driven), plus snippet fallbacks."

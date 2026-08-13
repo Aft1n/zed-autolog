@@ -1,0 +1,22 @@
+{
+  "Autolog": {
+    "prefix": "clog",
+    "body": ["console.log(\"$1: \", $1);", "$0"],
+    "description": "console.log with linked label/value tabstop"
+  },
+  "Autoerror": {
+    "prefix": "cerr",
+    "body": ["console.error(\"$1: \", $1);", "$0"],
+    "description": "console.error with linked label/value tabstop"
+  },
+  "Autowarn": {
+    "prefix": "cwarn",
+    "body": ["console.warn(\"$1: \", $1);", "$0"],
+    "description": "console.warn with linked label/value tabstop"
+  },
+  "Autotable": {
+    "prefix": "ctable",
+    "body": ["console.table($1);", "$0"],
+    "description": "console.table for an object or array"
+  }
+}

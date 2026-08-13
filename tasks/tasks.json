@@ -1,0 +1,100 @@
+[
+  {
+    "label": "autolog: insert console log",
+    "command": "node",
+    "args": ["/Users/aftin/Developer/zed-autolog/scripts/autolog.mjs", "--method=log", "--action=insert", "$ZED_FILE", "$ZED_ROW", "$ZED_COLUMN", "${ZED_SELECTED_TEXT:}"],
+    "save": "current",
+    "reveal": "never",
+    "hide": "on_success",
+    "allow_concurrent_runs": true,
+    "show_summary": false
+  },
+  {
+    "label": "autolog: insert console info",
+    "command": "node",
+    "args": ["/Users/aftin/Developer/zed-autolog/scripts/autolog.mjs", "--method=info", "--action=insert", "$ZED_FILE", "$ZED_ROW", "$ZED_COLUMN", "${ZED_SELECTED_TEXT:}"],
+    "save": "current",
+    "reveal": "never",
+    "hide": "on_success",
+    "allow_concurrent_runs": true,
+    "show_summary": false
+  },
+  {
+    "label": "autolog: insert console debug",
+    "command": "node",
+    "args": ["/Users/aftin/Developer/zed-autolog/scripts/autolog.mjs", "--method=debug", "--action=insert", "$ZED_FILE", "$ZED_ROW", "$ZED_COLUMN", "${ZED_SELECTED_TEXT:}"],
+    "save": "current",
+    "reveal": "never",
+    "hide": "on_success",
+    "allow_concurrent_runs": true,
+    "show_summary": false
+  },
+  {
+    "label": "autolog: insert console warn",
+    "command": "node",
+    "args": ["/Users/aftin/Developer/zed-autolog/scripts/autolog.mjs", "--method=warn", "--action=insert", "$ZED_FILE", "$ZED_ROW", "$ZED_COLUMN", "${ZED_SELECTED_TEXT:}"],
+    "save": "current",
+    "reveal": "never",
+    "hide": "on_success",
+    "allow_concurrent_runs": true,
+    "show_summary": false
+  },
+  {
+    "label": "autolog: insert console error",
+    "command": "node",
+    "args": ["/Users/aftin/Developer/zed-autolog/scripts/autolog.mjs", "--method=error", "--action=insert", "$ZED_FILE", "$ZED_ROW", "$ZED_COLUMN", "${ZED_SELECTED_TEXT:}"],
+    "save": "current",
+    "reveal": "never",
+    "hide": "on_success",
+    "allow_concurrent_runs": true,
+    "show_summary": false
+  },
+  {
+    "label": "autolog: insert console table",
+    "command": "node",
+    "args": ["/Users/aftin/Developer/zed-autolog/scripts/autolog.mjs", "--method=table", "--action=insert", "$ZED_FILE", "$ZED_ROW", "$ZED_COLUMN", "${ZED_SELECTED_TEXT:}"],
+    "save": "current",
+    "reveal": "never",
+    "hide": "on_success",
+    "allow_concurrent_runs": true,
+    "show_summary": false
+  },
+  {
+    "label": "autolog: comment all logs",
+    "command": "node",
+    "args": ["/Users/aftin/Developer/zed-autolog/scripts/autolog.mjs", "--action=comment", "$ZED_FILE"],
+    "save": "current",
+    "reveal": "never",
+    "hide": "on_success",
+    "allow_concurrent_runs": true,
+    "show_summary": false
+  },
+  {
+    "label": "autolog: uncomment all logs",
+    "command": "node",
+    "args": ["/Users/aftin/Developer/zed-autolog/scripts/autolog.mjs", "--action=uncomment", "$ZED_FILE"],
+    "save": "current",
+    "reveal": "never",
+    "hide": "on_success",
+    "allow_concurrent_runs": true,
+    "show_summary": false
+  },
+  {
+    "label": "autolog: delete all logs",
+    "command": "node",
+    "args": ["/Users/aftin/Developer/zed-autolog/scripts/autolog.mjs", "--action=delete", "$ZED_FILE"],
+    "save": "current",
+    "reveal": "never",
+    "hide": "on_success",
+    "allow_concurrent_runs": true,
+    "show_summary": false
+  },
+  {
+    "label": "autolog: open config",
+    "command": "zed",
+    "args": ["$HOME/.config/zed/autolog.json"],
+    "reveal": "no_focus",
+    "hide": "on_success",
+    "show_summary": false
+  }
+]
